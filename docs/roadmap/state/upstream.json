@@ -1,10 +1,20 @@
 {
-  "generated": "2026-11-29 19:41 UTC",
+  "generated": "2026-12-01 00:37 UTC",
   "kev": {
-    "catalogVersion": "2026.11.27",
-    "count": 1808,
-    "date": "2026-11-27",
+    "catalogVersion": "2026.11.30",
+    "count": 1810,
+    "date": "2026-11-30",
     "newest": [
+      {
+        "added": "2026-11-30",
+        "cve": "CVE-2026-125160",
+        "name": "TYPO3 CMS Information Disclosure Vulnerability"
+      },
+      {
+        "added": "2026-11-30",
+        "cve": "CVE-2026-61500",
+        "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+      },
       {
         "added": "2026-11-27",
         "cve": "CVE-2026-120705",
@@ -19,16 +29,6 @@
         "added": "2026-11-27",
         "cve": "CVE-2026-136716",
         "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
-      },
-      {
-        "added": "2026-11-25",
-        "cve": "CVE-2026-103406",
-        "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability"
-      },
-      {
-        "added": "2026-11-25",
-        "cve": "CVE-2026-133469",
-        "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
       }
     ]
   },
