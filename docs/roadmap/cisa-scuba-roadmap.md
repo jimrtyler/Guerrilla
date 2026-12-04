@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-03 14:05 UTC**
+Last scan: **2026-12-04 20:03 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-03 14:05 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.11.30 (2026-11-30) | 1810 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.04 (2026-12-04) | 1814 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -224,15 +224,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-139934` Microsoft Azure API Management Incorrect Authorization Vulnerability (added 2026-12-04)
+- `CVE-2026-80325` Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (added 2026-12-04)
+- `CVE-2026-80326` Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (added 2026-12-04)
+- `CVE-2026-87887` Acronis Acronis Backup Incorrect Authorization Vulnerability (added 2026-12-03)
 - `CVE-2026-125160` TYPO3 CMS Information Disclosure Vulnerability (added 2026-11-30)
-- `CVE-2026-61500` Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (added 2026-11-30)
-- `CVE-2026-120705` OSGeo GeoServer XML Injection Vulnerability (added 2026-11-27)
-- `CVE-2026-129243` OSGeo GeoServer Incorrect Authorization Vulnerability (added 2026-11-27)
-- `CVE-2026-136716` Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (added 2026-11-27)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-04
+- KEV catalog 2026.11.30 -> 2026.12.04 (+4 entries, now 1814)
 
 ### 2026-12-03
 - No upstream changes detected.
@@ -603,6 +606,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-05
 - No upstream changes detected.
-
-### 2026-08-04
-- KEV catalog 2026.07.29 -> 2026.08.03 (+1 entries, now 1657)
