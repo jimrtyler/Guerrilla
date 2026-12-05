@@ -1,5 +1,12 @@
 [
   {
+    "at": "2026-12-05 19:39 UTC",
+    "changes": [
+      "No upstream changes detected."
+    ],
+    "date": "2026-12-05"
+  },
+  {
     "at": "2026-12-04 20:03 UTC",
     "changes": [
       "KEV catalog 2026.11.30 -> 2026.12.04 (+4 entries, now 1814)"
@@ -844,12 +851,5 @@
       "KEV catalog 2026.08.04 -> 2026.08.06 (+1 entries, now 1661)"
     ],
     "date": "2026-08-06"
-  },
-  {
-    "at": "2026-08-05 13:41 UTC",
-    "changes": [
-      "No upstream changes detected."
-    ],
-    "date": "2026-08-05"
   }
 ]
