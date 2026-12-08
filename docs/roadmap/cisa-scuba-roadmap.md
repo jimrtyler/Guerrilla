@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-06 19:38 UTC**
+Last scan: **2026-12-08 00:56 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-06 19:38 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.04 (2026-12-04) | 1814 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.07 (2026-12-07) | 1815 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -19,15 +19,16 @@ Coverage compares the base policy ID (version tag stripped) so a version bump do
 
 | Baseline | Upstream policies | Covered by Guerrilla | Gap |
 |---|---|---|---|
-| ScubaGear MS.* | 224 | 79 | **145** |
+| ScubaGear MS.* | 225 | 79 | **146** |
 | ScubaGoggles GWS.* | 142 | 110 | **32** |
 
 Guerrilla references 80 MS.* and 110 GWS.* policy IDs today.
 
 ## ScubaGear (M365 / Entra) gaps
 
-145 upstream policies have no Guerrilla check yet (candidate roadmap items):
+146 upstream policies have no Guerrilla check yet (candidate roadmap items):
 
+- [ ] `MS.AAD.2.4`
 - [ ] `MS.AAD.3.9`
 - [ ] `MS.AAD.5.4`
 - [ ] `MS.AAD.9.1`
@@ -176,6 +177,7 @@ Guerrilla references 80 MS.* and 110 GWS.* policy IDs today.
 
 Version drift (Guerrilla references an older policy version than upstream):
 
+- `MS.AAD.2.3v1 -> MS.AAD.2.3v2`
 - `MS.DEFENDER.4.1v1 -> MS.DEFENDER.4.1v2`
 
 ## ScubaGoggles (Google Workspace) gaps
@@ -224,15 +226,20 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-145693` Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (added 2026-12-07)
 - `CVE-2026-139934` Microsoft Azure API Management Incorrect Authorization Vulnerability (added 2026-12-04)
 - `CVE-2026-80325` Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (added 2026-12-04)
 - `CVE-2026-80326` Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (added 2026-12-04)
 - `CVE-2026-87887` Acronis Acronis Backup Incorrect Authorization Vulnerability (added 2026-12-03)
-- `CVE-2026-125160` TYPO3 CMS Information Disclosure Vulnerability (added 2026-11-30)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-08
+- ScubaGear new policies: MS.AAD.2.3v2, MS.AAD.2.4v1
+- ScubaGear removed policies: MS.AAD.2.3v1
+- KEV catalog 2026.12.04 -> 2026.12.07 (+1 entries, now 1815)
 
 ### 2026-12-06
 - No upstream changes detected.
@@ -603,6 +610,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-08
 - KEV catalog 2026.08.06 -> 2026.08.07 (+1 entries, now 1662)
-
-### 2026-08-07
-- No upstream changes detected.

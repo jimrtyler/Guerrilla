@@ -1,10 +1,15 @@
 {
-  "generated": "2026-12-06 19:38 UTC",
+  "generated": "2026-12-08 00:56 UTC",
   "kev": {
-    "catalogVersion": "2026.12.04",
-    "count": 1814,
-    "date": "2026-12-04",
+    "catalogVersion": "2026.12.07",
+    "count": 1815,
+    "date": "2026-12-07",
     "newest": [
+      {
+        "added": "2026-12-07",
+        "cve": "CVE-2026-145693",
+        "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+      },
       {
         "added": "2026-12-04",
         "cve": "CVE-2026-139934",
@@ -24,11 +29,6 @@
         "added": "2026-12-03",
         "cve": "CVE-2026-87887",
         "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
-      },
-      {
-        "added": "2026-11-30",
-        "cve": "CVE-2026-125160",
-        "name": "TYPO3 CMS Information Disclosure Vulnerability"
       }
     ]
   },
@@ -37,7 +37,8 @@
       "MS.AAD.1.1v1",
       "MS.AAD.2.1v1",
       "MS.AAD.2.2v1",
-      "MS.AAD.2.3v1",
+      "MS.AAD.2.3v2",
+      "MS.AAD.2.4v1",
       "MS.AAD.3.1v1",
       "MS.AAD.3.2v2",
       "MS.AAD.3.3v2",
