@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-08 00:56 UTC**
+Last scan: **2026-12-08 22:46 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-08 00:56 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.07 (2026-12-07) | 1815 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.08 (2026-12-08) | 1815 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -237,9 +237,7 @@ Broader CISA context (CVE-level, not directly a config baseline):
 Most recent first. One entry per day the scanner ran.
 
 ### 2026-12-08
-- ScubaGear new policies: MS.AAD.2.3v2, MS.AAD.2.4v1
-- ScubaGear removed policies: MS.AAD.2.3v1
-- KEV catalog 2026.12.04 -> 2026.12.07 (+1 entries, now 1815)
+- KEV catalog 2026.12.07 -> 2026.12.08 (+0 entries, now 1815)
 
 ### 2026-12-06
 - No upstream changes detected.
