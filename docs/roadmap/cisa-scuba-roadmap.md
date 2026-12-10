@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-08 22:46 UTC**
+Last scan: **2026-12-10 01:56 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-08 22:46 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.08 (2026-12-08) | 1815 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.09 (2026-12-09) | 1821 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -20,7 +20,7 @@ Coverage compares the base policy ID (version tag stripped) so a version bump do
 | Baseline | Upstream policies | Covered by Guerrilla | Gap |
 |---|---|---|---|
 | ScubaGear MS.* | 225 | 79 | **146** |
-| ScubaGoggles GWS.* | 142 | 110 | **32** |
+| ScubaGoggles GWS.* | 154 | 110 | **44** |
 
 Guerrilla references 80 MS.* and 110 GWS.* policy IDs today.
 
@@ -182,7 +182,7 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 ## ScubaGoggles (Google Workspace) gaps
 
-32 upstream policies have no Guerrilla check yet (candidate roadmap items):
+44 upstream policies have no Guerrilla check yet (candidate roadmap items):
 
 - [ ] `GWS.CALENDAR.3.2`
 - [ ] `GWS.CHAT.5.1`
@@ -216,9 +216,22 @@ Version drift (Guerrilla references an older policy version than upstream):
 - [ ] `GWS.MEET.6.1`
 - [ ] `GWS.MEET.6.2`
 - [ ] `GWS.MEET.6.3`
+- [ ] `GWS.SI.1.1`
+- [ ] `GWS.SI.2.1`
+- [ ] `GWS.SI.3.1`
+- [ ] `GWS.SI.3.2`
+- [ ] `GWS.SI.4.1`
+- [ ] `GWS.SI.5.1`
+- [ ] `GWS.SI.6.1`
+- [ ] `GWS.SI.6.2`
+- [ ] `GWS.SI.6.3`
+- [ ] `GWS.SI.7.1`
+- [ ] `GWS.SI.8.1`
+- [ ] `GWS.SI.8.2`
 
 Version drift (Guerrilla references an older policy version than upstream):
 
+- `GWS.ASSUREDCONTROLS.2.1v1 -> GWS.ASSUREDCONTROLS.2.1v2`
 - `GWS.DRIVEDOCS.1.3v1 -> GWS.DRIVEDOCS.1.3v2`
 - `GWS.GMAIL.7.5v1 -> GWS.GMAIL.7.5v2`
 
@@ -226,15 +239,20 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
-- `CVE-2026-145693` Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (added 2026-12-07)
-- `CVE-2026-139934` Microsoft Azure API Management Incorrect Authorization Vulnerability (added 2026-12-04)
-- `CVE-2026-80325` Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (added 2026-12-04)
-- `CVE-2026-80326` Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (added 2026-12-04)
-- `CVE-2026-87887` Acronis Acronis Backup Incorrect Authorization Vulnerability (added 2026-12-03)
+- `CVE-2026-23871` Meta Platforms WhatsApp Improper Input Validation Vulnerability (added 2026-12-09)
+- `CVE-2026-52910` Linux Kernel BPF Reuseport Race Condition Vulnerability (added 2026-12-09)
+- `CVE-2026-142748` Microsoft .NET Framework Code Injection Vulnerability (added 2026-12-09)
+- `CVE-2026-145717` F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (added 2026-12-09)
+- `CVE-2026-144435` F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (added 2026-12-09)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-10
+- ScubaGoggles new policies: GWS.ASSUREDCONTROLS.2.1v2, GWS.SI.1.1v1, GWS.SI.2.1v1, GWS.SI.3.1v1, GWS.SI.3.2v1, GWS.SI.4.1v1, GWS.SI.5.1v1, GWS.SI.6.1v1, GWS.SI.6.2v1, GWS.SI.6.3v1, GWS.SI.7.1v1, GWS.SI.8.1v1, GWS.SI.8.2v1
+- ScubaGoggles removed policies: GWS.ASSUREDCONTROLS.2.1v1
+- KEV catalog 2026.12.08 -> 2026.12.09 (+6 entries, now 1821)
 
 ### 2026-12-08
 - KEV catalog 2026.12.07 -> 2026.12.08 (+0 entries, now 1815)
@@ -605,6 +623,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-09
 - No upstream changes detected.
-
-### 2026-08-08
-- KEV catalog 2026.08.06 -> 2026.08.07 (+1 entries, now 1662)

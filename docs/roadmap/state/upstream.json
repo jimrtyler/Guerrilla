@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-08 22:46 UTC",
+  "generated": "2026-12-10 01:56 UTC",
   "kev": {
-    "catalogVersion": "2026.12.08",
-    "count": 1815,
-    "date": "2026-12-08",
+    "catalogVersion": "2026.12.09",
+    "count": 1821,
+    "date": "2026-12-09",
     "newest": [
       {
-        "added": "2026-12-07",
-        "cve": "CVE-2026-145693",
-        "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+        "added": "2026-12-09",
+        "cve": "CVE-2026-23871",
+        "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
       },
       {
-        "added": "2026-12-04",
-        "cve": "CVE-2026-139934",
-        "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
+        "added": "2026-12-09",
+        "cve": "CVE-2026-52910",
+        "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
       },
       {
-        "added": "2026-12-04",
-        "cve": "CVE-2026-80325",
-        "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+        "added": "2026-12-09",
+        "cve": "CVE-2026-142748",
+        "name": "Microsoft .NET Framework Code Injection Vulnerability"
       },
       {
-        "added": "2026-12-04",
-        "cve": "CVE-2026-80326",
-        "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
+        "added": "2026-12-09",
+        "cve": "CVE-2026-145717",
+        "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
       },
       {
-        "added": "2026-12-03",
-        "cve": "CVE-2026-87887",
-        "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
+        "added": "2026-12-09",
+        "cve": "CVE-2026-144435",
+        "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
       }
     ]
   },
@@ -270,7 +270,7 @@
     "ids": [
       "GWS.ASSUREDCONTROLS.1.1v1",
       "GWS.ASSUREDCONTROLS.1.2v1",
-      "GWS.ASSUREDCONTROLS.2.1v1",
+      "GWS.ASSUREDCONTROLS.2.1v2",
       "GWS.CALENDAR.1.1v1",
       "GWS.CALENDAR.1.2v1",
       "GWS.CALENDAR.2.1v1",
@@ -409,6 +409,18 @@
       "GWS.MEET.6.1v1",
       "GWS.MEET.6.2v1",
       "GWS.MEET.6.3v1",
+      "GWS.SI.1.1v1",
+      "GWS.SI.2.1v1",
+      "GWS.SI.3.1v1",
+      "GWS.SI.3.2v1",
+      "GWS.SI.4.1v1",
+      "GWS.SI.5.1v1",
+      "GWS.SI.6.1v1",
+      "GWS.SI.6.2v1",
+      "GWS.SI.6.3v1",
+      "GWS.SI.7.1v1",
+      "GWS.SI.8.1v1",
+      "GWS.SI.8.2v1",
       "GWS.SITES.1.1v1"
     ],
     "release": {
