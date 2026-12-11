@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-10 01:56 UTC",
+  "generated": "2026-12-11 04:57 UTC",
   "kev": {
-    "catalogVersion": "2026.12.09",
-    "count": 1821,
-    "date": "2026-12-09",
+    "catalogVersion": "2026.12.10",
+    "count": 1825,
+    "date": "2026-12-10",
     "newest": [
+      {
+        "added": "2026-12-10",
+        "cve": "CVE-2026-136858",
+        "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+      },
+      {
+        "added": "2026-12-10",
+        "cve": "CVE-2026-147577",
+        "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+      },
+      {
+        "added": "2026-12-10",
+        "cve": "CVE-2026-0342",
+        "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+      },
+      {
+        "added": "2026-12-10",
+        "cve": "CVE-2026-105519",
+        "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+      },
       {
         "added": "2026-12-09",
         "cve": "CVE-2026-23871",
         "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
-      },
-      {
-        "added": "2026-12-09",
-        "cve": "CVE-2026-52910",
-        "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
-      },
-      {
-        "added": "2026-12-09",
-        "cve": "CVE-2026-142748",
-        "name": "Microsoft .NET Framework Code Injection Vulnerability"
-      },
-      {
-        "added": "2026-12-09",
-        "cve": "CVE-2026-145717",
-        "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
-      },
-      {
-        "added": "2026-12-09",
-        "cve": "CVE-2026-144435",
-        "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
       }
     ]
   },

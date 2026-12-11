@@ -1,5 +1,12 @@
 [
   {
+    "at": "2026-12-11 04:57 UTC",
+    "changes": [
+      "KEV catalog 2026.12.09 -> 2026.12.10 (+4 entries, now 1825)"
+    ],
+    "date": "2026-12-11"
+  },
+  {
     "at": "2026-12-10 01:56 UTC",
     "changes": [
       "ScubaGoggles new policies: GWS.ASSUREDCONTROLS.2.1v2, GWS.SI.1.1v1, GWS.SI.2.1v1, GWS.SI.3.1v1, GWS.SI.3.2v1, GWS.SI.4.1v1, GWS.SI.5.1v1, GWS.SI.6.1v1, GWS.SI.6.2v1, GWS.SI.6.3v1, GWS.SI.7.1v1, GWS.SI.8.1v1, GWS.SI.8.2v1",
@@ -846,12 +853,5 @@
       "No upstream changes detected."
     ],
     "date": "2026-08-10"
-  },
-  {
-    "at": "2026-08-09 12:27 UTC",
-    "changes": [
-      "No upstream changes detected."
-    ],
-    "date": "2026-08-09"
   }
 ]
