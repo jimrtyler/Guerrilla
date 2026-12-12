@@ -1,10 +1,15 @@
 {
-  "generated": "2026-12-11 04:57 UTC",
+  "generated": "2026-12-12 04:44 UTC",
   "kev": {
-    "catalogVersion": "2026.12.10",
-    "count": 1825,
-    "date": "2026-12-10",
+    "catalogVersion": "2026.12.11",
+    "count": 1826,
+    "date": "2026-12-11",
     "newest": [
+      {
+        "added": "2026-12-11",
+        "cve": "CVE-2026-140097",
+        "name": "Vite Improper Encoding or Escaping of Output Vulnerability"
+      },
       {
         "added": "2026-12-10",
         "cve": "CVE-2026-136858",
@@ -24,11 +29,6 @@
         "added": "2026-12-10",
         "cve": "CVE-2026-105519",
         "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
-      },
-      {
-        "added": "2026-12-09",
-        "cve": "CVE-2026-23871",
-        "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
       }
     ]
   },

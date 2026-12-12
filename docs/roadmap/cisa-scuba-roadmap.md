@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-11 04:57 UTC**
+Last scan: **2026-12-12 04:44 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-11 04:57 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.10 (2026-12-10) | 1825 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.11 (2026-12-11) | 1826 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -239,15 +239,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-140097` Vite Improper Encoding or Escaping of Output Vulnerability (added 2026-12-11)
 - `CVE-2026-136858` JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (added 2026-12-10)
 - `CVE-2026-147577` Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (added 2026-12-10)
 - `CVE-2026-0342` Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (added 2026-12-10)
 - `CVE-2026-105519` Microsoft Windows Improper Resolution of Path Equivalence Vulnerability (added 2026-12-10)
-- `CVE-2026-23871` Meta Platforms WhatsApp Improper Input Validation Vulnerability (added 2026-12-09)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-12
+- KEV catalog 2026.12.10 -> 2026.12.11 (+1 entries, now 1826)
 
 ### 2026-12-11
 - KEV catalog 2026.12.09 -> 2026.12.10 (+4 entries, now 1825)
@@ -620,6 +623,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-11
 - KEV catalog 2026.08.07 -> 2026.08.10 (+0 entries, now 1662)
-
-### 2026-08-10
-- No upstream changes detected.
