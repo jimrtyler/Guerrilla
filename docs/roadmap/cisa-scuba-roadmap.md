@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-12 04:44 UTC**
+Last scan: **2026-12-13 03:30 UTC**
 
 ## Upstream state
 
@@ -248,6 +248,9 @@ Broader CISA context (CVE-level, not directly a config baseline):
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-13
+- No upstream changes detected.
 
 ### 2026-12-12
 - KEV catalog 2026.12.10 -> 2026.12.11 (+1 entries, now 1826)
@@ -620,6 +623,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-12
 - KEV catalog 2026.08.10 -> 2026.08.11 (+3 entries, now 1665)
-
-### 2026-08-11
-- KEV catalog 2026.08.07 -> 2026.08.10 (+0 entries, now 1662)
