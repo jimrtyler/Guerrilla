@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-13 03:30 UTC**
+Last scan: **2026-12-14 02:53 UTC**
 
 ## Upstream state
 
@@ -248,6 +248,9 @@ Broader CISA context (CVE-level, not directly a config baseline):
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-14
+- No upstream changes detected.
 
 ### 2026-12-13
 - No upstream changes detected.
@@ -620,6 +623,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-13
 - ScubaGoggles new policies: GWS.MEET.6.3v1
-
-### 2026-08-12
-- KEV catalog 2026.08.10 -> 2026.08.11 (+3 entries, now 1665)
