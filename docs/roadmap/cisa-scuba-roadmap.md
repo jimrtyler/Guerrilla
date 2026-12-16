@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-16 05:22 UTC**
+Last scan: **2026-12-16 20:33 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-16 05:22 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.15 (2026-12-15) | 1828 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.16 (2026-12-16) | 1849 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -239,18 +239,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
-- `CVE-2026-142119` ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (added 2026-12-15)
-- `CVE-2026-123903` Broadcom VMware vCenter Server Improper Authentication Vulnerability (added 2026-12-15)
-- `CVE-2026-140097` Vite Improper Encoding or Escaping of Output Vulnerability (added 2026-12-11)
-- `CVE-2026-136858` JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (added 2026-12-10)
-- `CVE-2026-147577` Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (added 2026-12-10)
+- `CVE-2022-32793` Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
+- `CVE-2022-26771` Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
+- `CVE-2024-3157` Google Chromium Out-of-Bounds Write Vulnerability (added 2026-12-16)
+- `CVE-2026-120017` SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (added 2026-12-16)
+- `CVE-2025-29927` Vercel Next.js Improper Authorization Vulnerability (added 2026-12-16)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
 
 ### 2026-12-16
-- KEV catalog 2026.12.11 -> 2026.12.15 (+2 entries, now 1828)
+- KEV catalog 2026.12.15 -> 2026.12.16 (+21 entries, now 1849)
 
 ### 2026-12-15
 - No upstream changes detected.

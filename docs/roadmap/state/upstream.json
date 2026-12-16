@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-16 05:22 UTC",
+  "generated": "2026-12-16 20:33 UTC",
   "kev": {
-    "catalogVersion": "2026.12.15",
-    "count": 1828,
-    "date": "2026-12-15",
+    "catalogVersion": "2026.12.16",
+    "count": 1849,
+    "date": "2026-12-16",
     "newest": [
       {
-        "added": "2026-12-15",
-        "cve": "CVE-2026-142119",
-        "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+        "added": "2026-12-16",
+        "cve": "CVE-2022-32793",
+        "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
       },
       {
-        "added": "2026-12-15",
-        "cve": "CVE-2026-123903",
-        "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+        "added": "2026-12-16",
+        "cve": "CVE-2022-26771",
+        "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
       },
       {
-        "added": "2026-12-11",
-        "cve": "CVE-2026-140097",
-        "name": "Vite Improper Encoding or Escaping of Output Vulnerability"
+        "added": "2026-12-16",
+        "cve": "CVE-2024-3157",
+        "name": "Google Chromium Out-of-Bounds Write Vulnerability"
       },
       {
-        "added": "2026-12-10",
-        "cve": "CVE-2026-136858",
-        "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+        "added": "2026-12-16",
+        "cve": "CVE-2026-120017",
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
       },
       {
-        "added": "2026-12-10",
-        "cve": "CVE-2026-147577",
-        "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+        "added": "2026-12-16",
+        "cve": "CVE-2025-29927",
+        "name": "Vercel Next.js Improper Authorization Vulnerability"
       }
     ]
   },
