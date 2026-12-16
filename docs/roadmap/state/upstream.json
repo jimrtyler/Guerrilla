@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-15 09:06 UTC",
+  "generated": "2026-12-16 05:22 UTC",
   "kev": {
-    "catalogVersion": "2026.12.11",
-    "count": 1826,
-    "date": "2026-12-11",
+    "catalogVersion": "2026.12.15",
+    "count": 1828,
+    "date": "2026-12-15",
     "newest": [
+      {
+        "added": "2026-12-15",
+        "cve": "CVE-2026-142119",
+        "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+      },
+      {
+        "added": "2026-12-15",
+        "cve": "CVE-2026-123903",
+        "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+      },
       {
         "added": "2026-12-11",
         "cve": "CVE-2026-140097",
@@ -19,16 +29,6 @@
         "added": "2026-12-10",
         "cve": "CVE-2026-147577",
         "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
-      },
-      {
-        "added": "2026-12-10",
-        "cve": "CVE-2026-0342",
-        "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
-      },
-      {
-        "added": "2026-12-10",
-        "cve": "CVE-2026-105519",
-        "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
       }
     ]
   },
