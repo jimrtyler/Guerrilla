@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16 20:33 UTC",
+  "generated": "2026-12-17 17:25 UTC",
   "kev": {
     "catalogVersion": "2026.12.16",
-    "count": 1849,
+    "count": 1850,
     "date": "2026-12-16",
     "newest": [
       {
@@ -35,10 +35,12 @@
   "scubagear": {
     "ids": [
       "MS.AAD.1.1v1",
-      "MS.AAD.2.1v1",
+      "MS.AAD.2.1v2",
       "MS.AAD.2.2v1",
       "MS.AAD.2.3v2",
       "MS.AAD.2.4v1",
+      "MS.AAD.2.5v1",
+      "MS.AAD.2.6v1",
       "MS.AAD.3.1v1",
       "MS.AAD.3.2v2",
       "MS.AAD.3.3v2",

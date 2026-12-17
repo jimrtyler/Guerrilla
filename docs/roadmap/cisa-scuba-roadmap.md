@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-16 20:33 UTC**
+Last scan: **2026-12-17 17:25 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-16 20:33 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.16 (2026-12-16) | 1849 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.16 (2026-12-16) | 1850 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -19,16 +19,18 @@ Coverage compares the base policy ID (version tag stripped) so a version bump do
 
 | Baseline | Upstream policies | Covered by Guerrilla | Gap |
 |---|---|---|---|
-| ScubaGear MS.* | 225 | 79 | **146** |
+| ScubaGear MS.* | 227 | 79 | **148** |
 | ScubaGoggles GWS.* | 154 | 110 | **44** |
 
 Guerrilla references 80 MS.* and 110 GWS.* policy IDs today.
 
 ## ScubaGear (M365 / Entra) gaps
 
-146 upstream policies have no Guerrilla check yet (candidate roadmap items):
+148 upstream policies have no Guerrilla check yet (candidate roadmap items):
 
 - [ ] `MS.AAD.2.4`
+- [ ] `MS.AAD.2.5`
+- [ ] `MS.AAD.2.6`
 - [ ] `MS.AAD.3.9`
 - [ ] `MS.AAD.5.4`
 - [ ] `MS.AAD.9.1`
@@ -177,6 +179,7 @@ Guerrilla references 80 MS.* and 110 GWS.* policy IDs today.
 
 Version drift (Guerrilla references an older policy version than upstream):
 
+- `MS.AAD.2.1v1 -> MS.AAD.2.1v2`
 - `MS.AAD.2.3v1 -> MS.AAD.2.3v2`
 - `MS.DEFENDER.4.1v1 -> MS.DEFENDER.4.1v2`
 
@@ -248,6 +251,10 @@ Broader CISA context (CVE-level, not directly a config baseline):
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-17
+- ScubaGear new policies: MS.AAD.2.1v2, MS.AAD.2.5v1, MS.AAD.2.6v1
+- ScubaGear removed policies: MS.AAD.2.1v1
 
 ### 2026-12-16
 - KEV catalog 2026.12.15 -> 2026.12.16 (+21 entries, now 1849)
@@ -620,6 +627,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-16
 - No upstream changes detected.
-
-### 2026-08-15
-- KEV catalog 2026.08.11 -> 2026.08.14 (+0 entries, now 1665)
