@@ -1,10 +1,25 @@
 {
-  "generated": "2026-12-17 17:25 UTC",
+  "generated": "2026-12-18 17:04 UTC",
   "kev": {
-    "catalogVersion": "2026.12.16",
-    "count": 1850,
-    "date": "2026-12-16",
+    "catalogVersion": "2026.12.17",
+    "count": 1853,
+    "date": "2026-12-17",
     "newest": [
+      {
+        "added": "2026-12-17",
+        "cve": "CVE-2026-151754",
+        "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+      },
+      {
+        "added": "2026-12-17",
+        "cve": "CVE-2026-154269",
+        "name": "Drupal Core Missing Authorization Vulnerability"
+      },
+      {
+        "added": "2026-12-17",
+        "cve": "CVE-2026-133146",
+        "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
+      },
       {
         "added": "2026-12-16",
         "cve": "CVE-2022-32793",
@@ -14,21 +29,6 @@
         "added": "2026-12-16",
         "cve": "CVE-2022-26771",
         "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
-      },
-      {
-        "added": "2026-12-16",
-        "cve": "CVE-2024-3157",
-        "name": "Google Chromium Out-of-Bounds Write Vulnerability"
-      },
-      {
-        "added": "2026-12-16",
-        "cve": "CVE-2026-120017",
-        "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
-      },
-      {
-        "added": "2026-12-16",
-        "cve": "CVE-2025-29927",
-        "name": "Vercel Next.js Improper Authorization Vulnerability"
       }
     ]
   },

@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-17 17:25 UTC**
+Last scan: **2026-12-18 17:04 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-17 17:25 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.16 (2026-12-16) | 1850 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.17 (2026-12-17) | 1853 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -242,15 +242,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-151754` Barracuda Email Security Gateway OS Command Injection Vulnerability (added 2026-12-17)
+- `CVE-2026-154269` Drupal Core Missing Authorization Vulnerability (added 2026-12-17)
+- `CVE-2026-133146` Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (added 2026-12-17)
 - `CVE-2022-32793` Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
 - `CVE-2022-26771` Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- `CVE-2024-3157` Google Chromium Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- `CVE-2026-120017` SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (added 2026-12-16)
-- `CVE-2025-29927` Vercel Next.js Improper Authorization Vulnerability (added 2026-12-16)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-18
+- KEV catalog 2026.12.16 -> 2026.12.17 (+3 entries, now 1853)
 
 ### 2026-12-17
 - ScubaGear new policies: MS.AAD.2.1v2, MS.AAD.2.5v1, MS.AAD.2.6v1
@@ -623,7 +626,4 @@ Most recent first. One entry per day the scanner ran.
 - KEV catalog 2026.08.14 -> 2026.08.17 (+1 entries, now 1666)
 
 ### 2026-08-17
-- No upstream changes detected.
-
-### 2026-08-16
 - No upstream changes detected.
