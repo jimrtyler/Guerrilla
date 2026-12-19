@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-18 17:04 UTC",
+  "generated": "2026-12-19 16:14 UTC",
   "kev": {
-    "catalogVersion": "2026.12.17",
-    "count": 1853,
-    "date": "2026-12-17",
+    "catalogVersion": "2026.12.18",
+    "count": 1861,
+    "date": "2026-12-18",
     "newest": [
       {
-        "added": "2026-12-17",
-        "cve": "CVE-2026-151754",
-        "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+        "added": "2026-12-18",
+        "cve": "CVE-2026-152070",
+        "name": "Acronis Backup Improper Authorization Vulnerability"
       },
       {
-        "added": "2026-12-17",
-        "cve": "CVE-2026-154269",
-        "name": "Drupal Core Missing Authorization Vulnerability"
+        "added": "2026-12-18",
+        "cve": "CVE-2026-152079",
+        "name": "Acronis Backup OS Command Injection Vulnerability"
       },
       {
-        "added": "2026-12-17",
-        "cve": "CVE-2026-133146",
-        "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
+        "added": "2026-12-18",
+        "cve": "CVE-2026-146888",
+        "name": "Mitel MiCollab OS Command Injection Vulnerability"
       },
       {
-        "added": "2026-12-16",
-        "cve": "CVE-2022-32793",
-        "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+        "added": "2026-12-18",
+        "cve": "CVE-2026-146879",
+        "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
       },
       {
-        "added": "2026-12-16",
-        "cve": "CVE-2022-26771",
-        "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+        "added": "2026-12-18",
+        "cve": "CVE-2026-146868",
+        "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
       }
     ]
   },
