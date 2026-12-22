@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-21 20:33 UTC",
+  "generated": "2026-12-22 18:28 UTC",
   "kev": {
-    "catalogVersion": "2026.12.18",
-    "count": 1861,
-    "date": "2026-12-18",
+    "catalogVersion": "2026.12.22",
+    "count": 1863,
+    "date": "2026-12-22",
     "newest": [
+      {
+        "added": "2026-12-22",
+        "cve": "CVE-2026-138442",
+        "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
+      },
+      {
+        "added": "2026-12-22",
+        "cve": "CVE-2026-145459",
+        "name": "Apple iOS and iPadOS SQL Injection Vulnerability"
+      },
       {
         "added": "2026-12-18",
         "cve": "CVE-2026-152070",
@@ -19,16 +29,6 @@
         "added": "2026-12-18",
         "cve": "CVE-2026-146888",
         "name": "Mitel MiCollab OS Command Injection Vulnerability"
-      },
-      {
-        "added": "2026-12-18",
-        "cve": "CVE-2026-146879",
-        "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
-      },
-      {
-        "added": "2026-12-18",
-        "cve": "CVE-2026-146868",
-        "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
       }
     ]
   },

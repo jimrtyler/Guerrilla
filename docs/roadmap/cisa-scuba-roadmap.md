@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-21 20:33 UTC**
+Last scan: **2026-12-22 18:28 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-21 20:33 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.18 (2026-12-18) | 1861 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.22 (2026-12-22) | 1863 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -242,15 +242,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-138442` ServiceNow AI Platform Unsafe Reflection Vulnerability (added 2026-12-22)
+- `CVE-2026-145459` Apple iOS and iPadOS SQL Injection Vulnerability (added 2026-12-22)
 - `CVE-2026-152070` Acronis Backup Improper Authorization Vulnerability (added 2026-12-18)
 - `CVE-2026-152079` Acronis Backup OS Command Injection Vulnerability (added 2026-12-18)
 - `CVE-2026-146888` Mitel MiCollab OS Command Injection Vulnerability (added 2026-12-18)
-- `CVE-2026-146879` Mitel MiCollab Use of Hard-coded Credentials Vulnerability (added 2026-12-18)
-- `CVE-2026-146868` Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (added 2026-12-18)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-22
+- KEV catalog 2026.12.18 -> 2026.12.22 (+2 entries, now 1863)
 
 ### 2026-12-21
 - No upstream changes detected.
@@ -624,6 +627,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-21
 - KEV catalog 2026.08.19 -> 2026.08.21 (+2 entries, now 1673)
-
-### 2026-08-20
-- KEV catalog 2026.08.18 -> 2026.08.19 (+1 entries, now 1671)
