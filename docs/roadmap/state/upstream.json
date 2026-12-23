@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-22 18:28 UTC",
+  "generated": "2026-12-23 18:23 UTC",
   "kev": {
-    "catalogVersion": "2026.12.22",
-    "count": 1863,
-    "date": "2026-12-22",
+    "catalogVersion": "2026.12.23",
+    "count": 1867,
+    "date": "2026-12-23",
     "newest": [
+      {
+        "added": "2026-12-23",
+        "cve": "CVE-2026-156442",
+        "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
+      },
+      {
+        "added": "2026-12-23",
+        "cve": "CVE-2026-156441",
+        "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
+      },
+      {
+        "added": "2026-12-23",
+        "cve": "CVE-2026-125615",
+        "name": "Six Apart Movable Type OS Command Injection Vulnerability"
+      },
+      {
+        "added": "2026-12-23",
+        "cve": "CVE-2026-144980",
+        "name": "Six Apart Movable Type Observable Discrepancy Vulnerability"
+      },
       {
         "added": "2026-12-22",
         "cve": "CVE-2026-138442",
         "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
-      },
-      {
-        "added": "2026-12-22",
-        "cve": "CVE-2026-145459",
-        "name": "Apple iOS and iPadOS SQL Injection Vulnerability"
-      },
-      {
-        "added": "2026-12-18",
-        "cve": "CVE-2026-152070",
-        "name": "Acronis Backup Improper Authorization Vulnerability"
-      },
-      {
-        "added": "2026-12-18",
-        "cve": "CVE-2026-152079",
-        "name": "Acronis Backup OS Command Injection Vulnerability"
-      },
-      {
-        "added": "2026-12-18",
-        "cve": "CVE-2026-146888",
-        "name": "Mitel MiCollab OS Command Injection Vulnerability"
       }
     ]
   },

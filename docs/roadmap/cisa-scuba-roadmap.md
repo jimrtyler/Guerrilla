@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-22 18:28 UTC**
+Last scan: **2026-12-23 18:23 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-22 18:28 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.22 (2026-12-22) | 1863 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.23 (2026-12-23) | 1867 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -242,15 +242,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-156442` Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (added 2026-12-23)
+- `CVE-2026-156441` Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (added 2026-12-23)
+- `CVE-2026-125615` Six Apart Movable Type OS Command Injection Vulnerability (added 2026-12-23)
+- `CVE-2026-144980` Six Apart Movable Type Observable Discrepancy Vulnerability (added 2026-12-23)
 - `CVE-2026-138442` ServiceNow AI Platform Unsafe Reflection Vulnerability (added 2026-12-22)
-- `CVE-2026-145459` Apple iOS and iPadOS SQL Injection Vulnerability (added 2026-12-22)
-- `CVE-2026-152070` Acronis Backup Improper Authorization Vulnerability (added 2026-12-18)
-- `CVE-2026-152079` Acronis Backup OS Command Injection Vulnerability (added 2026-12-18)
-- `CVE-2026-146888` Mitel MiCollab OS Command Injection Vulnerability (added 2026-12-18)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-23
+- KEV catalog 2026.12.22 -> 2026.12.23 (+4 entries, now 1867)
 
 ### 2026-12-22
 - KEV catalog 2026.12.18 -> 2026.12.22 (+2 entries, now 1863)
@@ -624,6 +627,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-22
 - No upstream changes detected.
-
-### 2026-08-21
-- KEV catalog 2026.08.19 -> 2026.08.21 (+2 entries, now 1673)
