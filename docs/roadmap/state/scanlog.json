@@ -1,5 +1,12 @@
 [
   {
+    "at": "2026-12-25 18:02 UTC",
+    "changes": [
+      "No upstream changes detected."
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "at": "2026-12-24 18:02 UTC",
     "changes": [
       "No upstream changes detected."
@@ -847,12 +854,5 @@
       "No upstream changes detected."
     ],
     "date": "2026-08-24"
-  },
-  {
-    "at": "2026-08-23 12:18 UTC",
-    "changes": [
-      "No upstream changes detected."
-    ],
-    "date": "2026-08-23"
   }
 ]
