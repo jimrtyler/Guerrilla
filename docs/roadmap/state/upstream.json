@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-28 21:47 UTC",
+  "generated": "2026-12-29 19:21 UTC",
   "kev": {
-    "catalogVersion": "2026.12.28",
-    "count": 1870,
-    "date": "2026-12-28",
+    "catalogVersion": "2026.12.29",
+    "count": 1874,
+    "date": "2026-12-29",
     "newest": [
+      {
+        "added": "2026-12-29",
+        "cve": "CVE-2026-161211",
+        "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+      },
+      {
+        "added": "2026-12-29",
+        "cve": "CVE-2026-52728",
+        "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
+      },
+      {
+        "added": "2026-12-29",
+        "cve": "CVE-2020-15175",
+        "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+      },
+      {
+        "added": "2026-12-29",
+        "cve": "CVE-2026-149358",
+        "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+      },
       {
         "added": "2026-12-28",
         "cve": "CVE-2026-152654",
         "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
-      },
-      {
-        "added": "2026-12-28",
-        "cve": "CVE-2026-139968",
-        "name": "Six Apart Movable Type Code Injection Vulnerability"
-      },
-      {
-        "added": "2026-12-28",
-        "cve": "CVE-2026-155261",
-        "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
-      },
-      {
-        "added": "2026-12-23",
-        "cve": "CVE-2026-156442",
-        "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
-      },
-      {
-        "added": "2026-12-23",
-        "cve": "CVE-2026-156441",
-        "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
       }
     ]
   },
@@ -49,7 +49,7 @@
       "MS.AAD.3.6v1",
       "MS.AAD.3.7v1",
       "MS.AAD.3.8v1",
-      "MS.AAD.3.9v1",
+      "MS.AAD.3.9v2",
       "MS.AAD.4.1v1",
       "MS.AAD.5.1v1",
       "MS.AAD.5.2v1",

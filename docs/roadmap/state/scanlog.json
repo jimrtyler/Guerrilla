@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-29 19:21 UTC",
+    "changes": [
+      "ScubaGear new policies: MS.AAD.3.9v2",
+      "ScubaGear removed policies: MS.AAD.3.9v1",
+      "KEV catalog 2026.12.28 -> 2026.12.29 (+4 entries, now 1874)"
+    ],
+    "date": "2026-12-29"
+  },
+  {
     "at": "2026-12-28 21:47 UTC",
     "changes": [
       "KEV catalog 2026.12.23 -> 2026.12.28 (+3 entries, now 1870)"
@@ -847,12 +856,5 @@
       "No upstream changes detected."
     ],
     "date": "2026-08-28"
-  },
-  {
-    "at": "2026-08-27 21:25 UTC",
-    "changes": [
-      "KEV catalog 2026.08.25 -> 2026.08.27 (+9 entries, now 1685)"
-    ],
-    "date": "2026-08-27"
   }
 ]

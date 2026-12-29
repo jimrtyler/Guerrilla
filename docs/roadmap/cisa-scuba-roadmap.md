@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-28 21:47 UTC**
+Last scan: **2026-12-29 19:21 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-28 21:47 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.28 (2026-12-28) | 1870 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.29 (2026-12-29) | 1874 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -242,15 +242,20 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
+- `CVE-2026-161211` Validator Nu.Validator Improper Control of Generation of Code Vulnerability (added 2026-12-29)
+- `CVE-2026-52728` pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (added 2026-12-29)
+- `CVE-2020-15175` Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (added 2026-12-29)
+- `CVE-2026-149358` CAREL boss Supervisors Use of Weak Credentials Vulnerability (added 2026-12-29)
 - `CVE-2026-152654` SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-28)
-- `CVE-2026-139968` Six Apart Movable Type Code Injection Vulnerability (added 2026-12-28)
-- `CVE-2026-155261` Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (added 2026-12-28)
-- `CVE-2026-156442` Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (added 2026-12-23)
-- `CVE-2026-156441` Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (added 2026-12-23)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-29
+- ScubaGear new policies: MS.AAD.3.9v2
+- ScubaGear removed policies: MS.AAD.3.9v1
+- KEV catalog 2026.12.28 -> 2026.12.29 (+4 entries, now 1874)
 
 ### 2026-12-28
 - KEV catalog 2026.12.23 -> 2026.12.28 (+3 entries, now 1870)
@@ -624,6 +629,3 @@ Most recent first. One entry per day the scanner ran.
 
 ### 2026-08-28
 - No upstream changes detected.
-
-### 2026-08-27
-- KEV catalog 2026.08.25 -> 2026.08.27 (+9 entries, now 1685)
