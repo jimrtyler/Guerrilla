@@ -2,7 +2,7 @@
 
 > Generated daily by `.github/workflows/cisa-roadmap.yml` (`scripts/roadmap/cisa-scan.py`). Do not edit by hand: changes are overwritten on the next scan. This is a deterministic diff of upstream CISA SCuBA baselines against the checks Guerrilla ships. No AI is involved.
 
-Last scan: **2026-12-29 19:21 UTC**
+Last scan: **2026-12-30 18:51 UTC**
 
 ## Upstream state
 
@@ -10,7 +10,7 @@ Last scan: **2026-12-29 19:21 UTC**
 |---|---|---|
 | ScubaGear (M365 / Entra) | [v2.0.0](https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0) (2026-10-22) | MS.* Secure Configuration Baselines |
 | ScubaGoggles (Google Workspace) | [v1.1.0](https://github.com/cisagov/ScubaGoggles/releases/tag/v1.1.0) (2026-10-22) | GWS.* Secure Configuration Baselines |
-| CISA KEV catalog | 2026.12.29 (2026-12-29) | 1874 known-exploited CVEs |
+| CISA KEV catalog | 2026.12.30 (2026-12-30) | 1882 known-exploited CVEs |
 | CISA BOD 25-01 | [SCuBA mandate](https://www.cisa.gov/news-events/directives/binding-operational-directive-25-01) | Secure cloud baselines for FCEB M365 |
 
 ## SCuBA coverage summary
@@ -242,15 +242,18 @@ Version drift (Guerrilla references an older policy version than upstream):
 
 Broader CISA context (CVE-level, not directly a config baseline):
 
-- `CVE-2026-161211` Validator Nu.Validator Improper Control of Generation of Code Vulnerability (added 2026-12-29)
-- `CVE-2026-52728` pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (added 2026-12-29)
-- `CVE-2020-15175` Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (added 2026-12-29)
-- `CVE-2026-149358` CAREL boss Supervisors Use of Weak Credentials Vulnerability (added 2026-12-29)
-- `CVE-2026-152654` SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-28)
+- `CVE-2026-107105` Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-30)
+- `CVE-2026-149566` Broadcom VMware vCenter OS Command Injection Vulnerability (added 2026-12-30)
+- `CVE-2026-13403` Trellix HX Console Server-Side Request Forgery Vulnerability (added 2026-12-30)
+- `CVE-2026-107101` Trellix HX Console Authentication Bypass by Spoofing Vulnerability (added 2026-12-30)
+- `CVE-2026-94182` PaperCut NG/MF Weak Authentication Vulnerability (added 2026-12-30)
 
 ## Scan log
 
 Most recent first. One entry per day the scanner ran.
+
+### 2026-12-30
+- KEV catalog 2026.12.29 -> 2026.12.30 (+8 entries, now 1882)
 
 ### 2026-12-29
 - ScubaGear new policies: MS.AAD.3.9v2
@@ -625,7 +628,4 @@ Most recent first. One entry per day the scanner ran.
 - No upstream changes detected.
 
 ### 2026-08-29
-- No upstream changes detected.
-
-### 2026-08-28
 - No upstream changes detected.

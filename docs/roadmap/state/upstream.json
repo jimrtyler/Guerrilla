@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-29 19:21 UTC",
+  "generated": "2026-12-30 18:51 UTC",
   "kev": {
-    "catalogVersion": "2026.12.29",
-    "count": 1874,
-    "date": "2026-12-29",
+    "catalogVersion": "2026.12.30",
+    "count": 1882,
+    "date": "2026-12-30",
     "newest": [
       {
-        "added": "2026-12-29",
-        "cve": "CVE-2026-161211",
-        "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+        "added": "2026-12-30",
+        "cve": "CVE-2026-107105",
+        "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
       },
       {
-        "added": "2026-12-29",
-        "cve": "CVE-2026-52728",
-        "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
+        "added": "2026-12-30",
+        "cve": "CVE-2026-149566",
+        "name": "Broadcom VMware vCenter OS Command Injection Vulnerability"
       },
       {
-        "added": "2026-12-29",
-        "cve": "CVE-2020-15175",
-        "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+        "added": "2026-12-30",
+        "cve": "CVE-2026-13403",
+        "name": "Trellix HX Console Server-Side Request Forgery Vulnerability"
       },
       {
-        "added": "2026-12-29",
-        "cve": "CVE-2026-149358",
-        "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+        "added": "2026-12-30",
+        "cve": "CVE-2026-107101",
+        "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability"
       },
       {
-        "added": "2026-12-28",
-        "cve": "CVE-2026-152654",
-        "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+        "added": "2026-12-30",
+        "cve": "CVE-2026-94182",
+        "name": "PaperCut NG/MF Weak Authentication Vulnerability"
       }
     ]
   },
