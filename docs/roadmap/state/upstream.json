@@ -1,10 +1,15 @@
 {
-  "generated": "2026-12-30 18:51 UTC",
+  "generated": "2026-12-31 19:13 UTC",
   "kev": {
-    "catalogVersion": "2026.12.30",
-    "count": 1882,
-    "date": "2026-12-30",
+    "catalogVersion": "2026.12.31",
+    "count": 1883,
+    "date": "2026-12-31",
     "newest": [
+      {
+        "added": "2026-12-31",
+        "cve": "CVE-2026-160777",
+        "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+      },
       {
         "added": "2026-12-30",
         "cve": "CVE-2026-107105",
@@ -24,11 +29,6 @@
         "added": "2026-12-30",
         "cve": "CVE-2026-107101",
         "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability"
-      },
-      {
-        "added": "2026-12-30",
-        "cve": "CVE-2026-94182",
-        "name": "PaperCut NG/MF Weak Authentication Vulnerability"
       }
     ]
   },
